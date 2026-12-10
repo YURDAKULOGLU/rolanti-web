@@ -1,0 +1,12 @@
+{
+  "name": "Rölanti Oto Servis",
+  "role": {"tr": "Konsept çalışma · web sitesi, Reels, reklam seti", "en": "Concept work · website, Reels, ad set"},
+  "detail": {
+    "tr": "İzmir'de uydurma bir özel oto servis için baştan sona kurulan marka: isim, logo, dokununca arızayı anlatan gösterge paneli, iş emri gibi okunan fiyat listesi ve WhatsApp'ta hazır gelen randevu mesajı. Söz tek: önce teşhis, sonra yazılı fiyat, sonra iş.",
+    "en": "A brand built end to end for an invented independent car repair shop in Izmir: name, logo, a dashboard that explains each warning lamp when tapped, a price list that reads like a work order, and a booking message that arrives ready in WhatsApp. One promise: diagnosis first, a written price second, the work third."
+  },
+  "shot": "showcase/shot.webp",
+  "logo": "showcase/logo.svg",
+  "plate": "dark",
+  "accent": "#ffb300"
+}
